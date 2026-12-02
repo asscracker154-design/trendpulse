@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrendPulse</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="pulse-dot" aria-hidden="true"></span>TrendPulse</div>
+  <nav class="nav" id="nav" aria-label="Main">
+    <button class="nav-btn active" data-target="dashboard">Dashboard</button>
+    <button class="nav-btn" data-target="trends">Trends</button>
+    <button class="nav-btn" data-target="sources">Sources</button>
+    <button class="nav-btn" data-target="content">Content</button>
+    <button class="nav-btn" data-target="analytics">Analytics</button>
+    <button class="nav-btn" data-target="settings">Settings</button>
+  </nav>
+</header>
+<main>
+  <section id="dashboard" class="panel active">
+    <h1>Dashboard</h1>
+    <p class="sub">The morning overview lands here once the sources module is wired in.</p>
+    <div class="cards">
+      <div class="card"><h2>Trends today</h2><p>Phase 2: the 6am Central gather pulls AP, LivenewsNow, RealClearPolitics and the military filter.</p></div>
+      <div class="card"><h2>Subjects picked</h2><p>Phase 3: the picker ranks the gather and chooses the day's 3&ndash;4 subjects.</p></div>
+      <div class="card"><h2>Content queue</h2><p>Phase 4: videos and memes build here, then hold for review.</p></div>
+      <div class="card"><h2>Posting schedule</h2><p>Phase 7: the timed daily release, 6&ndash;8 posts across the four accounts.</p></div>
+    </div>
+  </section>
+  <section id="trends" class="panel">
+    <h1>Trends</h1>
+    <p class="sub">Phase 2: the 6am gather feeds this board.</p>
+    <div class="cards">
+      <div class="card"><h2>Source sweep</h2><p>Associated Press, LivenewsNow live side, RealClearPolitics Congress, and the military filter.</p></div>
+    </div>
+  </section>
+  <section id="sources" class="panel">
+    <h1>Sources</h1>
+    <p class="sub">Phase 2 wires the fetching. More sources join later.</p>
+    <div class="cards">
+      <div class="card"><h2>Associated Press</h2><p>apnews.com, wire reporting.</p></div>
+      <div class="card"><h2>LivenewsNow</h2><p>Homepage and live streams; the article list runs stale.</p></div>
+      <div class="card"><h2>RealClearPolitics</h2><p>Congress page.</p></div>
+      <div class="card"><h2>Military filter</h2><p>Standing flag for any global military involvement.</p></div>
+    </div>
+  </section>
+  <section id="content" class="panel">
+    <h1>Content</h1>
+    <p class="sub">Phase 4: video scripts and memes in your voice. Stage 1 holds everything for your eyes before anything moves.</p>
+    <div class="cards">
+      <div class="card"><h2>Review first</h2><p>Your nudges train the taste. Straight-to-SMM comes when the nudging stops.</p></div>
+    </div>
+  </section>
+  <section id="analytics" class="panel">
+    <h1>Analytics</h1>
+    <p class="sub">Phase 9: what worked and what didn't, per platform.</p>
+  </section>
+  <section id="settings" class="panel">
+    <h1>Settings</h1>
+    <p class="sub">Phase 10: accounts, flood mode for the creation seminar series, autonomy windows.</p>
+  </section>
+</main>
+<footer class="foot">Phase 1 &mdash; shell. The engine comes phase by phase.</footer>
+<script src="app.js"></script>
+</body>
+</html>
