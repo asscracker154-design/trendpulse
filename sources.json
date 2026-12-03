@@ -1,0 +1,36 @@
+{
+  "gather_hour": "06:00 America/Chicago",
+  "sources": [
+    {
+      "id": "ap",
+      "name": "Associated Press",
+      "url": "https://apnews.com/hub/ap-top-news",
+      "fetch_route": "browser",
+      "status": "active",
+      "note": "Cloudflare blocks plain HTTP fetches, so the gather uses the browser route for AP."
+    },
+    {
+      "id": "livenewsnow",
+      "name": "LivenewsNow",
+      "url": "https://www.livenewsnow.com/",
+      "fetch_route": "http",
+      "status": "active",
+      "note": "Homepage and live streams only. The Updates article list runs years stale; verify dates before any story is picked."
+    },
+    {
+      "id": "rcp_congress",
+      "name": "RealClearPolitics, Congress",
+      "url": "https://www.realclearpolitics.com/index.html?page=congress",
+      "fetch_route": "http",
+      "status": "active",
+      "note": "Jon's locked starter source. Non-politics sidebar sections get filtered out at the picker."
+    },
+    {
+      "id": "military_filter",
+      "name": "Military filter",
+      "type": "filter",
+      "status": "active",
+      "note": "Standing flag from Jon: any story touching global military involvement gets flagged military=true at gather time."
+    }
+  ]
+}

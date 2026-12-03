@@ -21,9 +21,9 @@
 <main>
   <section id="dashboard" class="panel active">
     <h1>Dashboard</h1>
-    <p class="sub">The morning overview lands here once the sources module is wired in.</p>
+    <p class="sub">The morning overview. The gather runs at 6am Central.</p>
     <div class="cards">
-      <div class="card"><h2>Trends today</h2><p>Phase 2: the 6am Central gather pulls AP, LivenewsNow, RealClearPolitics and the military filter.</p></div>
+      <div class="card"><h2>Trends today</h2><p id="dash-gather">The sources module pulled its first real batch; the picker ranks it in phase 3.</p></div>
       <div class="card"><h2>Subjects picked</h2><p>Phase 3: the picker ranks the gather and chooses the day's 3&ndash;4 subjects.</p></div>
       <div class="card"><h2>Content queue</h2><p>Phase 4: videos and memes build here, then hold for review.</p></div>
       <div class="card"><h2>Posting schedule</h2><p>Phase 7: the timed daily release, 6&ndash;8 posts across the four accounts.</p></div>
@@ -31,20 +31,22 @@
   </section>
   <section id="trends" class="panel">
     <h1>Trends</h1>
-    <p class="sub">Phase 2: the 6am gather feeds this board.</p>
+    <p class="sub">The gather feeds this board. Phase 3 adds the ranking.</p>
     <div class="cards">
       <div class="card"><h2>Source sweep</h2><p>Associated Press, LivenewsNow live side, RealClearPolitics Congress, and the military filter.</p></div>
     </div>
   </section>
   <section id="sources" class="panel">
     <h1>Sources</h1>
-    <p class="sub">Phase 2 wires the fetching. More sources join later.</p>
-    <div class="cards">
-      <div class="card"><h2>Associated Press</h2><p>apnews.com, wire reporting.</p></div>
+    <p class="sub" id="sources-status">Checking the latest gather&hellip;</p>
+    <div class="cards" id="source-cards">
+      <div class="card"><h2>Associated Press</h2><p>apnews.com, wire reporting. Gather uses the browser route; AP blocks plain fetches.</p></div>
       <div class="card"><h2>LivenewsNow</h2><p>Homepage and live streams; the article list runs stale.</p></div>
       <div class="card"><h2>RealClearPolitics</h2><p>Congress page.</p></div>
       <div class="card"><h2>Military filter</h2><p>Standing flag for any global military involvement.</p></div>
     </div>
+    <h2 class="listhead">Latest pull</h2>
+    <ul class="headlines" id="headline-list"></ul>
   </section>
   <section id="content" class="panel">
     <h1>Content</h1>
@@ -62,7 +64,7 @@
     <p class="sub">Phase 10: accounts, flood mode for the creation seminar series, autonomy windows.</p>
   </section>
 </main>
-<footer class="foot">Phase 1 &mdash; shell. The engine comes phase by phase.</footer>
+<footer class="foot">Phase 2 &mdash; sources module live. The picker comes next.</footer>
 <script src="app.js"></script>
 </body>
 </html>

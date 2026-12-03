@@ -1,0 +1,163 @@
+{
+  "gathered_at": "2026-12-03T01:30:23+00:00",
+  "sources": [
+    {
+      "id": "ap",
+      "name": "Associated Press",
+      "status": "blocked",
+      "error": "AP blocks plain HTTP fetches (403). The gather needs the browser route for AP.",
+      "stories": []
+    },
+    {
+      "id": "livenewsnow",
+      "name": "LivenewsNow",
+      "status": "ok",
+      "error": null,
+      "stories": [
+        {
+          "title": "MSNBC Live Stream (MS NOW): Watch Free Online",
+          "url": "https://www.livenewsnow.com/american/msnbc-live-stream.html",
+          "military": false
+        },
+        {
+          "title": "Watch First Presidential Debate Between Hillary Clinton and Donald Trump",
+          "url": "https://www.livenewsnow.com/american/watch-first-presidential-debate-hillary-clinton-trump.html",
+          "military": false
+        },
+        {
+          "title": "A New Audio Tape Shows Trump Talking with the Indicted Businessmen",
+          "url": "https://www.livenewsnow.com/updates/a-new-audio-tape-shows-trump-talking-with-the-indicted-businessmen.html",
+          "military": false
+        },
+        {
+          "title": "Mystery surrounds Kim Jong Un\u2019s health once again",
+          "url": "https://www.livenewsnow.com/updates/mystery-surrounds-kim-jong-uns-health-once-again.html",
+          "military": false
+        },
+        {
+          "title": "Australia demands action on Chinese wet markets from G20",
+          "url": "https://www.livenewsnow.com/updates/australia-demands-action-on-chinese-wet-markets-from-g20.html",
+          "military": false
+        },
+        {
+          "title": "All England Club: Wimbledon Cancellation Coming after Latest Meetings",
+          "url": "https://www.livenewsnow.com/updates/all-england-club-wimbledon-cancellation-coming-after-latest-meetings.html",
+          "military": false
+        },
+        {
+          "title": "US Targets Taliban in its First Air Strike after Signing of...",
+          "url": "https://www.livenewsnow.com/updates/us-targets-taliban-in-its-first-air-strike-after-signing-of-the-peace-deal.html",
+          "military": true
+        },
+        {
+          "title": "World Bank Has Announced $12bn Aid Package for Developing World to...",
+          "url": "https://www.livenewsnow.com/updates/world-bank-has-announced-12bn-aid-package-for-developing-world-to-fight-corona.html",
+          "military": false
+        },
+        {
+          "title": "Taliban All Set to Attack Afghan Soldiers if Demands not Met",
+          "url": "https://www.livenewsnow.com/updates/taliban-all-set-to-attack-afghan-soldiers-if-demands-not-met.html",
+          "military": true
+        },
+        {
+          "title": "Jack Welch, Former Legendary General Electric CEO is Dead at 84",
+          "url": "https://www.livenewsnow.com/updates/jack-welch-former-legendary-general-electric-ceo-is-dead-at-84.html",
+          "military": false
+        },
+        {
+          "title": "Pete Buttigieg, Former South Bend Mayor Pulls out of Presidential Race",
+          "url": "https://www.livenewsnow.com/updates/pete-buttigieg-former-south-bend-mayor-pulls-out-of-presidential-race.html",
+          "military": false
+        },
+        {
+          "title": "Obama not Willing to Endorse Anyone Yet including Biden",
+          "url": "https://www.livenewsnow.com/updates/obama-not-willing-to-endorse-anyone-yet-including-biden.html",
+          "military": false
+        }
+      ],
+      "note": "Article list runs years stale; verify dates before picking."
+    },
+    {
+      "id": "rcp_congress",
+      "name": "RealClearPolitics, Congress",
+      "status": "ok",
+      "error": null,
+      "stories": [
+        {
+          "title": "It\u2019s Time for Dems To Fight Dirty. Very Dirty",
+          "url": "https://www.theguardian.com/global/2026/nov/30/its-time-to-fight-dirty",
+          "military": false
+        },
+        {
+          "title": "A Near-Miraculous Piece of Goldilocks Legislation",
+          "url": "https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordability.html?unlocked_article_code=1.U1E.oqUK.TWwvU7k17IDI&amp;smid=url-share",
+          "military": false
+        },
+        {
+          "title": "Sorry, Progressives, You'll Never Beat Basic Economics",
+          "url": "https://www.washingtonexaminer.com/in_focus/4818943/progressives-never-beat-basic-economics-new-york-amazon-fee/",
+          "military": false
+        },
+        {
+          "title": "JB Pritzker\u2019s Illinois Folly",
+          "url": "https://www.wsj.com/opinion/jb-pritzkers-illinois-folly-6298e6cf?st=F2y2Wk",
+          "military": false
+        },
+        {
+          "title": "One Sure Thing States Led by Dems Can Count On",
+          "url": "https://nypost.com/2026/11/27/opinion/the-one-sure-thing-states-can-count-on-when-led-by-democrats/",
+          "military": false
+        },
+        {
+          "title": "Goodbye, Electoral College",
+          "url": "https://www.nytimes.com/2026/11/23/opinion/national-popular-vote.html?unlocked_article_code=1.UFE.wi4Y.-QM2-cRm0M86&amp;smid=url-share",
+          "military": false
+        },
+        {
+          "title": "Why the Left Lost in Spain",
+          "url": "https://www.theamericanconservative.com/why-the-left-lost-in-spain/",
+          "military": false
+        },
+        {
+          "title": "What Made Warren Buffett Great",
+          "url": "https://www.thefp.com/p/warren-buffett-great-joe-nocera?token=eyJnaWZ0X2lkIjoiM2EyZmY1ZTgtNmQ2My00ZTVmLWJjMzEtMmQzYzhhNDdlOTFjIiwiaWF0IjoxNzk2MjI0NjI2LCJleHAiOjE3OTY0ODM4MjYsImlzcyI6InB1Yi0yNjAzNDciLCJzdWIiOiJnaWZ0LWFydGljbGUifQ.e3GLfuzeCzvPLefF0HQGQfdjYTm3OvtDSQnM6Gzfw0s&amp;utm_source=gift-article",
+          "military": true
+        },
+        {
+          "title": "An Outrageous Delay of Justice in the Nidal Hasan Case",
+          "url": "https://www.washingtonexaminer.com/daily-memo/4819423/outrageous-delay-justice-nidal-hasan-fort-hood-case/",
+          "military": false
+        },
+        {
+          "title": "Schumer's Battle Isn't Over Yet",
+          "url": "https://www.ms.now/opinion/schumer-senate-democrats-leader-van-hollen",
+          "military": false
+        },
+        {
+          "title": "Vance Challenges Dems, & GOP, in Potential '28 Preview",
+          "url": "https://www.nbcnews.com/politics/jd-vance/vance-challenges-democrats-republicans-potential-2028-preview-rcna612235",
+          "military": false
+        },
+        {
+          "title": "Why China, Not U.S., Should Fear Economic War",
+          "url": "https://nationalinterest.org/feature/why-china-not-america-should-fear-an-economic-war",
+          "military": true
+        },
+        {
+          "title": "White House's New SI Force Should Be Used To Win",
+          "url": "https://www.realcleardefense.com/grand-strategy/articles/the-white-houses-new-super-intelligence-force-2026-12-01",
+          "military": false
+        },
+        {
+          "title": "Axel Kaiser Raises the Alarm on 'Nazi-Communism'",
+          "url": "https://www.realclearpolitics.com/history/video/axel-kaiser-raises-the-alarm-on-nazi-communism-get-real-w-david-desrosiers-2026-12-01",
+          "military": false
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "stories": 26,
+    "military": 4
+  }
+}
