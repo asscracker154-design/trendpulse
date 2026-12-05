@@ -1,5 +1,5 @@
 {
-  "gathered_at": "2026-12-03T01:30:23+00:00",
+  "gathered_at": "2026-12-05T05:23:51+00:00",
   "sources": [
     {
       "id": "ap",
@@ -84,23 +84,28 @@
       "error": null,
       "stories": [
         {
-          "title": "It\u2019s Time for Dems To Fight Dirty. Very Dirty",
-          "url": "https://www.theguardian.com/global/2026/nov/30/its-time-to-fight-dirty",
+          "title": "Another Progressive Prosecutor Is Out",
+          "url": "https://www.city-journal.org/article/st-louis-attorney-kimberly-gardner-disbarred?skip=1",
           "military": false
         },
         {
-          "title": "A Near-Miraculous Piece of Goldilocks Legislation",
-          "url": "https://www.nytimes.com/2026/12/02/opinion/permitting-bill-democrats-affordability.html?unlocked_article_code=1.U1E.oqUK.TWwvU7k17IDI&amp;smid=url-share",
+          "title": "The Era of Rationalization Is Over",
+          "url": "https://mag.commonplace.org/p/vice-president-vance-the-era-of-rationalization",
           "military": false
         },
         {
-          "title": "Sorry, Progressives, You'll Never Beat Basic Economics",
-          "url": "https://www.washingtonexaminer.com/in_focus/4818943/progressives-never-beat-basic-economics-new-york-amazon-fee/",
+          "title": "Did You Think Trump Was Done? It's Just a New Chapter",
+          "url": "https://spectator.com/article/really-think-maga-dead-post-midterms/?edition=us&amp;rcp=true",
           "military": false
         },
         {
-          "title": "JB Pritzker\u2019s Illinois Folly",
-          "url": "https://www.wsj.com/opinion/jb-pritzkers-illinois-folly-6298e6cf?st=F2y2Wk",
+          "title": "Vance Fires 1st Shot in War for 2028 Nomination",
+          "url": "https://www.theamericanconservative.com/vance-fires-the-first-shot-in-the-war-for-the-28-nomination/",
+          "military": true
+        },
+        {
+          "title": "Why Spain's Voters Turned Against the Left",
+          "url": "https://www.newyorker.com/news/the-lede/why-spains-voters-swung-to-the-right?utm_campaign=partnerpromo&amp;utm_term=rcp",
           "military": false
         },
         {
@@ -114,43 +119,38 @@
           "military": false
         },
         {
+          "title": "The USAID Files Complete a Chilling Picture",
+          "url": "https://www.thefp.com/p/matt-taibbi-usaid-files-global-censorship?token=eyJnaWZ0X2lkIjoiNDc5NTM1NjItZDAxNS00YzcyLWJhNGMtZGIxYTdkNTM4MDU4IiwiaWF0IjoxNzk2Mjk2NjIyLCJleHAiOjE3OTY1NTU4MjIsImlzcyI6InB1Yi0yNjAzNDciLCJzdWIiOiJnaWZ0LWFydGljbGUifQ._uL1ONRWvzTlRpnmnepdmBfvTzBCWGr_XCTwoUCmmj4&amp;utm_source=gift-article#skip_deep_link",
+          "military": false
+        },
+        {
           "title": "Why the Left Lost in Spain",
           "url": "https://www.theamericanconservative.com/why-the-left-lost-in-spain/",
           "military": false
         },
         {
-          "title": "What Made Warren Buffett Great",
-          "url": "https://www.thefp.com/p/warren-buffett-great-joe-nocera?token=eyJnaWZ0X2lkIjoiM2EyZmY1ZTgtNmQ2My00ZTVmLWJjMzEtMmQzYzhhNDdlOTFjIiwiaWF0IjoxNzk2MjI0NjI2LCJleHAiOjE3OTY0ODM4MjYsImlzcyI6InB1Yi0yNjAzNDciLCJzdWIiOiJnaWZ0LWFydGljbGUifQ.e3GLfuzeCzvPLefF0HQGQfdjYTm3OvtDSQnM6Gzfw0s&amp;utm_source=gift-article",
-          "military": true
-        },
-        {
-          "title": "An Outrageous Delay of Justice in the Nidal Hasan Case",
-          "url": "https://www.washingtonexaminer.com/daily-memo/4819423/outrageous-delay-justice-nidal-hasan-fort-hood-case/",
+          "title": "How We Can Afford Affordability",
+          "url": "https://prospect.org/2026/12/03/how-we-can-afford-affordability/",
           "military": false
         },
         {
-          "title": "Schumer's Battle Isn't Over Yet",
-          "url": "https://www.ms.now/opinion/schumer-senate-democrats-leader-van-hollen",
+          "title": "Jensen Huang Deserves the Hook",
+          "url": "https://www.wsj.com/opinion/jensen-huang-deserves-the-hook-fe0de58e?st=5hdkWD",
           "military": false
         },
         {
-          "title": "Vance Challenges Dems, & GOP, in Potential '28 Preview",
-          "url": "https://www.nbcnews.com/politics/jd-vance/vance-challenges-democrats-republicans-potential-2028-preview-rcna612235",
+          "title": "It's a Joke To Think U.S. Will Stop China Developing AI",
+          "url": "https://www.realclearpolitics.com/technology/video/massie-overblown-ai-concerns-are-not-about-keeping-it-from-china-its-about-keeping-it-from-you-2026-12-03",
           "military": false
         },
         {
-          "title": "Why China, Not U.S., Should Fear Economic War",
-          "url": "https://nationalinterest.org/feature/why-china-not-america-should-fear-an-economic-war",
-          "military": true
-        },
-        {
-          "title": "White House's New SI Force Should Be Used To Win",
-          "url": "https://www.realcleardefense.com/grand-strategy/articles/the-white-houses-new-super-intelligence-force-2026-12-01",
+          "title": "Catherine Herridge: 2nd '27 Samizdat Honoree Announced",
+          "url": "https://www.realclearpolitics.com/the-media-free-press/articles/catherine-herridge-second-2027-samizdat-honoree-announced-2026-12-04",
           "military": false
         },
         {
-          "title": "Axel Kaiser Raises the Alarm on 'Nazi-Communism'",
-          "url": "https://www.realclearpolitics.com/history/video/axel-kaiser-raises-the-alarm-on-nazi-communism-get-real-w-david-desrosiers-2026-12-01",
+          "title": "JFK and the CIA, Back in the Spotlight",
+          "url": "https://www.americanthinker.com/articles/2026/12/kennedy-and-the-cia-back-in-the-spotlight/",
           "military": false
         }
       ]
@@ -158,6 +158,6 @@
   ],
   "totals": {
     "stories": 26,
-    "military": 4
+    "military": 3
   }
 }

@@ -1,5 +1,5 @@
 # The tag-team championship of taking your rights
-Story #1 draft, built from Jon's angle. Source: Mehdi Hasan, The Guardian, Nov 30, 2026, "It's time for Democrats to fight dirty." Status: stage 1, held for Jon's review.
+Story #1 draft, built from Jon's angle. Source: Mehdi Hasan, The Guardian, Nov 30, 2026, "It's time for Democrats to fight dirty." Status: stage 1 review PASSED Fri Dec 4 2026 (Jon: "its close for sure the premises are accurate... keep this and move forward"). Kept as-is.
 
 ---
 
